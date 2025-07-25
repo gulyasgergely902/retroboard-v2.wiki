@@ -30,7 +30,7 @@ source rb_venv/bin/activate
 ```
 python3 -m pip install -r requirements.txt
 ```
-4. Start the application using Gunicorn:
+4. Enter the directory `src` then start the application using Gunicorn:
 ```
 gunicorn -w 1 -b 0.0.0.0:8000 run:app
 ```
