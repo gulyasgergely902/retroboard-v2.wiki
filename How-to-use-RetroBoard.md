@@ -1,4 +1,4 @@
-# First steps with RetroBoard
+# How to use RetroBoard
 
 ## On this page
 
